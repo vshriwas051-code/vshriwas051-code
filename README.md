@@ -61,3 +61,18 @@ Third-semester BE CSE student at Sapthagiri NPS University, Bengaluru. I like AI
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,vite,java,pytorch,opencv,mysql,linux,git,github,vscode&theme=dark&perline=7"/>
 </p>
 
+## GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vshriwas051-code&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=vshriwas051-code&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda&sideLabels=ccd6f6&currStreakNum=ccd6f6&sideNums=ccd6f6&dates=8892b0&stroke=1e3a8a&hide_border=true&border_radius=10"/>
+</p>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vshriwas051-code&layout=compact&langs_count=8&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&hide_border=true&border_radius=10"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vshriwas051-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6"/>
+</p>
+

@@ -76,3 +76,14 @@ Third-semester BE CSE student at Sapthagiri NPS University, Bengaluru. I like AI
   <img src="https://github-profile-trophy.vercel.app/?username=vshriwas051-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6"/>
 </p>
 
+## Hackathons and wins
+
+| Event | Project | Result |
+| --- | --- | --- |
+| CHAOS · IEEE RUAS, Pravrutti 2.0 (Oct 2026) | **GeneGuard**: predicts antibiotic resistance from bacterial genomes | 🥉 Second Runner-Up |
+| The Big Hack 2.0 · Tech Habba 2026 (Nov 2026) | **The Language Barrier**: Kannada jailbreaks in open models | 🏅 Top 4 |
+| LaserHacks 2026 · Lasell University, USA (Oct 2026) | **MemGuard**: zero-trust memory security for AI agents | Presented |
+| STEM for Impact 2026 · Presidency University (Nov 2026) | **Pahunch**: offline circuit lab for rural students | Built in 24 h |
+| Graph Hacks · WeMakeDevs x FalkorDB (Oct 2026) | **Blast Radius**: on-call incident agent with a knowledge graph | Submitted |
+| wHACKiest 2026 · CodeRIT, MSRIT (Dec 2026) | **Vetter**: open-source MCP server security checker | In progress |
+

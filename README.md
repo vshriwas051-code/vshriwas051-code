@@ -87,3 +87,14 @@ Third-semester BE CSE student at Sapthagiri NPS University, Bengaluru. I like AI
 | Graph Hacks · WeMakeDevs x FalkorDB (Oct 2026) | **Blast Radius**: on-call incident agent with a knowledge graph | Submitted |
 | wHACKiest 2026 · CodeRIT, MSRIT (Dec 2026) | **Vetter**: open-source MCP server security checker | In progress |
 
+## Featured projects
+
+<p align="center">
+  <a href="https://github.com/vshriwas051-code/niche-vc-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=niche-vc-project&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
+  <a href="https://github.com/vshriwas051-code/memguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=memguard&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/vshriwas051-code/drug-field-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=drug-field-test&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
+  <a href="https://github.com/vshriwas051-code/plant-disease"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=plant-disease&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
+</p>
+

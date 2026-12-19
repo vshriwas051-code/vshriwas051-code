@@ -98,3 +98,16 @@ Third-semester BE CSE student at Sapthagiri NPS University, Bengaluru. I like AI
   <a href="https://github.com/vshriwas051-code/plant-disease"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=plant-disease&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
 </p>
 
+## Contribution activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vshriwas051-code&bg_color=0a192f&color=ccd6f6&line=64ffda&point=ffffff&area=true&area_color=64ffda&title_color=64ffda&hide_border=true&radius=10" width="100%"/>
+
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/vshriwas051-code/vshriwas051-code/output/snake.svg" width="100%"/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vshriwas051-code&label=Profile%20views&color=1e3a8a&style=flat-square"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0a192f&height=120&section=footer" width="100%"/>

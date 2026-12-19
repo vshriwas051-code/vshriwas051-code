@@ -10,3 +10,21 @@
   <a href="https://github.com/vshriwas051-code"><img src="https://img.shields.io/badge/GitHub-1e3a8a?style=for-the-badge&logo=github&logoColor=64ffda"/></a>
 </p>
 
+## About me
+
+- 🔭 Currently building **Vetter**, an open-source security checker for MCP servers
+- 🧪 Researching predictive CPU / GPU / Neural Engine scheduling on Apple Silicon
+- 🏆 Building at hackathons across Bengaluru and online with team Stark Industry Interns
+
+<details>
+<summary><b>More about me</b></summary>
+<br/>
+Third-semester BE CSE student at Sapthagiri NPS University, Bengaluru. I like AI security, computer vision and anything that can go from idea to working demo in 24 hours. Open to tech internships.
+</details>
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,vite,java,pytorch,opencv,mysql,linux,git,github,vscode&theme=dark&perline=7"/>
+</p>
+

@@ -109,11 +109,11 @@ Deep learning model for plant leaf disease detection.
 <img width="100%" src="./assets/sec-02.svg" alt="Recently shipped"/>
 
 <!--START_SECTION:shipped-->
-- [sinukatneoulsy](https://github.com/vshriwas051-code/sinukatneoulsy) · No description yet · <sub>03 Dec 2026</sub>
-- [personal-expense-tracker](https://github.com/vshriwas051-code/personal-expense-tracker) · No description yet · <sub>02 Dec 2026</sub>
-- [snpsu-exam-fee-portal](https://github.com/vshriwas051-code/snpsu-exam-fee-portal) · No description yet · <sub>29 Nov 2026</sub>
+- [sinukatneoulsy](https://github.com/vshriwas051-code/sinukatneoulsy) · Terminal-based hospital management system for patient intake · <sub>03 Dec 2026</sub>
+- [personal-expense-tracker](https://github.com/vshriwas051-code/personal-expense-tracker) · DBMS project: personal expense tracker · <sub>02 Dec 2026</sub>
+- [snpsu-exam-fee-portal](https://github.com/vshriwas051-code/snpsu-exam-fee-portal) · WRITE ONE LINE ABOUT THIS PROJECT · <sub>29 Nov 2026</sub>
 - [career-recommender](https://github.com/vshriwas051-code/career-recommender) · AI career recommendation system: student profile → top-3 job roles with reasons, skill gaps and next steps · <sub>23 Nov 2026</sub>
-- [pahunch](https://github.com/vshriwas051-code/pahunch) · No description yet · <sub>17 Nov 2026</sub>
+- [pahunch](https://github.com/vshriwas051-code/pahunch) · Offline circuit lab for rural students (STEM for Impact 2026) · <sub>17 Nov 2026</sub>
 <!--END_SECTION:shipped-->
 
 

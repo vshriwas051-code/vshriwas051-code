@@ -1,0 +1,9 @@
+{
+  "type": "normal",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#8b949e",
+  "strongColor": "#64ffda",
+  "weakColor": "#30363d",
+  "radarColor": "#64ffda",
+  "contribColors": ["#161b22", "#1e3a5f", "#1e4fa8", "#3b82f6", "#64ffda"]
+}

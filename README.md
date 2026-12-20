@@ -117,7 +117,7 @@
 <!-- ============ 07 CONTRIBUTIONS ============ -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=07+%C2%B7+Contributions"/>
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+<img src="./profile-3d-contrib/profile-customize.svg" width="100%"/>
 
 <img src="https://raw.githubusercontent.com/vshriwas051-code/vshriwas051-code/output/snake.svg" width="100%"/>
 

@@ -1,20 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
 <defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<linearGradient id="pulse" x1="0" x2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset=".5" stop-color="#e6edf3" stop-opacity=".9"/><stop offset="1" stop-color="#e6edf3" stop-opacity="0"/></linearGradient></defs>
-<style>
-  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
-  .p { animation: run 3.2s cubic-bezier(.6,0,.4,1) infinite; }
-  .b { animation: blink 1.1s steps(1) infinite; }
-  @keyframes run { from {transform:translateX(175px)} to {transform:translateX(1200px)} }
-  @keyframes blink { 50% {opacity:0} }
-</style>
-<path d="M2 14V2H14" fill="none" stroke="#e6edf3" stroke-width="2" filter="url(#glow)"/>
-<path d="M2 50V62H14" fill="none" stroke="#e6edf3" stroke-width="2" filter="url(#glow)"/>
+<linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset=".5" stop-color="#e6edf3" stop-opacity=".9"/><stop offset="1" stop-color="#e6edf3" stop-opacity="0"/></linearGradient></defs>
+<style>text { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; } .p { animation: run 3.2s cubic-bezier(.6,0,.4,1) infinite; } .b { animation: blink 1.1s steps(1) infinite; }
+@keyframes run { from { transform:translateX(232px) } to { transform:translateX(1200px) } } @keyframes blink { 50% { opacity:0 } }</style>
+<path d="M2 14V2H14M2 50V62H14" fill="none" stroke="#e6edf3" stroke-width="2" filter="url(#glow)"/>
 <text x="22" y="40" fill="#6e7681" font-size="16" letter-spacing="2">[07]</text>
 <text x="80" y="40" fill="#e6edf3" font-size="22" font-weight="700" letter-spacing="6" filter="url(#glow)">CONTRIBUTIONS</text>
-<rect class="b" x="285" y="24" width="10" height="18" fill="#e6edf3"/>
-<line x1="315" y1="33" x2="1196" y2="33" stroke="#30363d"/>
-<g stroke="#30363d"><line x1="355" y1="29" x2="355" y2="37"/><line x1="435" y1="29" x2="435" y2="37"/><line x1="515" y1="29" x2="515" y2="37"/><line x1="595" y1="29" x2="595" y2="37"/><line x1="675" y1="29" x2="675" y2="37"/><line x1="755" y1="29" x2="755" y2="37"/><line x1="835" y1="29" x2="835" y2="37"/><line x1="915" y1="29" x2="915" y2="37"/><line x1="995" y1="29" x2="995" y2="37"/><line x1="1075" y1="29" x2="1075" y2="37"/><line x1="1155" y1="29" x2="1155" y2="37"/></g>
-<rect class="p" x="0" y="31.5" width="140" height="3" fill="url(#pulse)"/>
-<text x="1196" y="56" text-anchor="end" fill="#6e7681" font-size="10" letter-spacing="2">SECTION 07/07</text>
-</svg>
+<rect class="b" x="338" y="24" width="10" height="18" fill="#e6edf3"/>
+<line x1="372" y1="33" x2="1196" y2="33" stroke="#30363d"/><g stroke="#30363d"><line x1="412" y1="29" x2="412" y2="37"/><line x1="492" y1="29" x2="492" y2="37"/><line x1="572" y1="29" x2="572" y2="37"/><line x1="652" y1="29" x2="652" y2="37"/><line x1="732" y1="29" x2="732" y2="37"/><line x1="812" y1="29" x2="812" y2="37"/><line x1="892" y1="29" x2="892" y2="37"/><line x1="972" y1="29" x2="972" y2="37"/><line x1="1052" y1="29" x2="1052" y2="37"/><line x1="1132" y1="29" x2="1132" y2="37"/></g>
+<rect class="p" x="0" y="31.5" width="140" height="3" fill="url(#p)"/>
+<text x="1196" y="56" text-anchor="end" fill="#6e7681" font-size="10" letter-spacing="2">SECTION 07/07</text></svg>

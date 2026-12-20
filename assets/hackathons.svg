@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="524" viewBox="0 0 1200 524">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#161b22"/></pattern>
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset="1" stop-color="#e6edf3" stop-opacity=".06"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#6e7681"/><stop offset="1" stop-color="#e6edf3"/></linearGradient>
+<clipPath id="cp"><path d="M16 0H1184L1200 16V508L1184 524H16L0 508V16Z"/></clipPath>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.lbl { fill:#6e7681; font-size:13px; letter-spacing:2px; }
+.txt { fill:#8b949e; font-size:16px; }
+.hi { fill:#e6edf3; }
+.blink { animation: blink 1.1s steps(1) infinite; }
+.fade { opacity:0; animation: fade .6s ease-out forwards; }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.4s cubic-bezier(.2,.8,.2,1) forwards; transform: scaleX(0); }
+.scan { animation: scan 6s linear infinite; }
+@keyframes blink { 50% { opacity:0 } }
+@keyframes fade { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+@keyframes grow { to { transform: scaleX(1) } }
+@keyframes scan { from { transform:translateY(-140px) } to { transform:translateY(900px) } }
+</style>
+<g clip-path="url(#cp)"><rect width="1200" height="524" fill="#0a0e13"/><rect width="1200" height="524" fill="url(#g)"/><rect class="scan" width="1200" height="140" fill="url(#sg)"/></g>
+<path d="M16 0H1184L1200 16V508L1184 524H16L0 508V16Z" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<g stroke="#e6edf3" stroke-width="2" fill="none" filter="url(#glow)"><path d="M6 30V6H30"/><path d="M1170 6H1194V30"/><path d="M6 494V518H30"/><path d="M1194 494V518H1170"/></g>
+<text x="34" y="32" class="lbl" style="font-size:12px">MISSION LOG <tspan class="hi">//</tspan> HACKATHONS</text>
+<circle cx="878" cy="28" r="4" fill="#e6edf3" class="blink" filter="url(#glow)"/><text x="1166" y="32" text-anchor="end" class="lbl" style="font-size:12px">7 EVENTS · 2 PODIUMS · 1 FIRST</text>
+<line x1="34" y1="46" x2="1166" y2="46" stroke="#161b22"/>
+<text x="56" y="80" class="lbl">DATE</text><text x="190" y="80" class="lbl">EVENT</text><text x="640" y="80" class="lbl">BUILD</text><text x="1166" y="80" text-anchor="end" class="lbl">RESULT</text>
+<line x1="34" y1="94" x2="1166" y2="94" stroke="#30363d"/><g class="fade" style="animation-delay:0.20s"><rect x="31" y="112" width="6" height="6" fill="#30363d"/>
+<text x="56" y="122" class="lbl">DEC 2026</text>
+<text x="190" y="122" class="txt" font-size="15">wHACKiest 2026 · CodeRIT, MSRIT</text>
+<text x="640" y="122" class="hi" font-size="16" font-weight="700">Vetter</text>
+<text x="640" y="142" class="lbl" style="font-size:12px;letter-spacing:0">open-source MCP server security checker</text>
+<text x="1166" y="122" text-anchor="end" class="txt" font-size="15" >IN PROGRESS</text>
+<line x1="34" y1="156" x2="1166" y2="156" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.32s"><rect x="31" y="168" width="6" height="6" fill="#30363d"/>
+<text x="56" y="178" class="lbl">NOV 2026</text>
+<text x="190" y="178" class="txt" font-size="15">The Big Hack 2.0 · Tech Habba 2026</text>
+<text x="640" y="178" class="hi" font-size="16" font-weight="700">The Language Barrier</text>
+<text x="640" y="198" class="lbl" style="font-size:12px;letter-spacing:0">measuring and reducing Kannada jailbrea…</text>
+<text x="1166" y="178" text-anchor="end" class="txt" font-size="15" >TOP 4</text>
+<line x1="34" y1="212" x2="1166" y2="212" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.44s"><rect x="31" y="224" width="6" height="6" fill="#30363d"/>
+<text x="56" y="234" class="lbl">NOV 2026</text>
+<text x="190" y="234" class="txt" font-size="15">STEM for Impact 2026 · Presidency University</text>
+<text x="640" y="234" class="hi" font-size="16" font-weight="700">Pahunch</text>
+<text x="640" y="254" class="lbl" style="font-size:12px;letter-spacing:0">offline circuit lab for rural students</text>
+<text x="1166" y="234" text-anchor="end" class="txt" font-size="15" >BUILT IN 24 H</text>
+<line x1="34" y1="268" x2="1166" y2="268" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.56s"><path d="M34 278l7 12h-14z" fill="#e6edf3" filter="url(#glow)"/>
+<text x="56" y="290" class="lbl">NOV 2026</text>
+<text x="190" y="290" class="hi" font-size="15">NHCE Ideathon 2026 · New Horizon College of…</text>
+<text x="640" y="290" class="hi" font-size="16" font-weight="700">LoopLoad</text>
+<text x="640" y="310" class="lbl" style="font-size:12px;letter-spacing:0">AI planner that chains loaded trips so…</text>
+<text x="1166" y="290" text-anchor="end" class="hi" font-size="15" filter="url(#glow)">1ST PLACE</text>
+<line x1="34" y1="324" x2="1166" y2="324" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.68s"><rect x="31" y="336" width="6" height="6" fill="#30363d"/>
+<text x="56" y="346" class="lbl">OCT 2026</text>
+<text x="190" y="346" class="txt" font-size="15">LaserHacks 2026 · Lasell University, USA</text>
+<text x="640" y="346" class="hi" font-size="16" font-weight="700">MemGuard</text>
+<text x="640" y="366" class="lbl" style="font-size:12px;letter-spacing:0">zero-trust memory security for AI agents</text>
+<text x="1166" y="346" text-anchor="end" class="txt" font-size="15" >PRESENTED</text>
+<line x1="34" y1="380" x2="1166" y2="380" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.80s"><rect x="31" y="392" width="6" height="6" fill="#30363d"/>
+<text x="56" y="402" class="lbl">OCT 2026</text>
+<text x="190" y="402" class="txt" font-size="15">Graph Hacks · WeMakeDevs x FalkorDB</text>
+<text x="640" y="402" class="hi" font-size="16" font-weight="700">Blast Radius</text>
+<text x="640" y="422" class="lbl" style="font-size:12px;letter-spacing:0">on-call incident agent with a knowledge…</text>
+<text x="1166" y="402" text-anchor="end" class="txt" font-size="15" >SUBMITTED</text>
+<line x1="34" y1="436" x2="1166" y2="436" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.92s"><path d="M34 446l7 12h-14z" fill="#e6edf3" filter="url(#glow)"/>
+<text x="56" y="458" class="lbl">OCT 2026</text>
+<text x="190" y="458" class="hi" font-size="15">CHAOS · IEEE RUAS, Pravrutti 2.0</text>
+<text x="640" y="458" class="hi" font-size="16" font-weight="700">GeneGuard</text>
+<text x="640" y="478" class="lbl" style="font-size:12px;letter-spacing:0">predicts antibiotic resistance from bac…</text>
+<text x="1166" y="458" text-anchor="end" class="hi" font-size="15" filter="url(#glow)">SECOND RUNNER-UP</text>
+<line x1="34" y1="492" x2="1166" y2="492" stroke="#161b22"/></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#161b22"/></pattern>
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset="1" stop-color="#e6edf3" stop-opacity=".06"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#6e7681"/><stop offset="1" stop-color="#e6edf3"/></linearGradient>
+<clipPath id="cp"><path d="M16 0H1184L1200 16V280L1184 296H16L0 280V16Z"/></clipPath>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.lbl { fill:#6e7681; font-size:13px; letter-spacing:2px; }
+.txt { fill:#8b949e; font-size:16px; }
+.hi { fill:#e6edf3; }
+.blink { animation: blink 1.1s steps(1) infinite; }
+.fade { opacity:0; animation: fade .6s ease-out forwards; }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.4s cubic-bezier(.2,.8,.2,1) forwards; transform: scaleX(0); }
+.scan { animation: scan 6s linear infinite; }
+@keyframes blink { 50% { opacity:0 } }
+@keyframes fade { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+@keyframes grow { to { transform: scaleX(1) } }
+@keyframes scan { from { transform:translateY(-140px) } to { transform:translateY(900px) } }
+</style>
+<g clip-path="url(#cp)"><rect width="1200" height="296" fill="#0a0e13"/><rect width="1200" height="296" fill="url(#g)"/><rect class="scan" width="1200" height="140" fill="url(#sg)"/></g>
+<path d="M16 0H1184L1200 16V280L1184 296H16L0 280V16Z" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<g stroke="#e6edf3" stroke-width="2" fill="none" filter="url(#glow)"><path d="M6 30V6H30"/><path d="M1170 6H1194V30"/><path d="M6 266V290H30"/><path d="M1194 266V290H1170"/></g>
+<text x="34" y="32" class="lbl" style="font-size:12px">LOADOUT <tspan class="hi">//</tspan> TECH STACK</text>
+<circle cx="1108" cy="28" r="4" fill="#e6edf3" class="blink" filter="url(#glow)"/><text x="1166" y="32" text-anchor="end" class="lbl" style="font-size:12px">READY</text>
+<line x1="34" y1="46" x2="1166" y2="46" stroke="#161b22"/>
+<text x="34" y="84" class="lbl">LANGUAGES</text><g class="fade" style="animation-delay:0.39s"><path d="M236 62H315.6V88L309.6 94H230V68Z" fill="#161b22" stroke="#30363d"/><text x="244" y="84" class="hi" font-size="16">Python</text></g><g class="fade" style="animation-delay:0.47s"><path d="M333.6 62H451.6V88L445.6 94H327.6V68Z" fill="#161b22" stroke="#30363d"/><text x="341.6" y="84" class="hi" font-size="16">TypeScript</text></g><g class="fade" style="animation-delay:0.59s"><path d="M469.6 62H587.6V88L581.6 94H463.6V68Z" fill="#161b22" stroke="#30363d"/><text x="477.6" y="84" class="hi" font-size="16">JavaScript</text></g><g class="fade" style="animation-delay:0.70s"><path d="M605.6 62H666.0V88L660.0 94H599.6V68Z" fill="#161b22" stroke="#30363d"/><text x="613.6" y="84" class="hi" font-size="16">Java</text></g><g class="fade" style="animation-delay:0.76s"><path d="M684.0 62H734.8V88L728.8 94H678.0V68Z" fill="#161b22" stroke="#30363d"/><text x="692.0" y="84" class="hi" font-size="16">SQL</text></g><text x="34" y="136" class="lbl">ML / AI</text><g class="fade" style="animation-delay:0.39s"><path d="M236 114H325.2V140L319.2 146H230V120Z" fill="#161b22" stroke="#30363d"/><text x="244" y="136" class="hi" font-size="16">PyTorch</text></g><g class="fade" style="animation-delay:0.48s"><path d="M343.2 114H422.79999999999995V140L416.79999999999995 146H337.2V120Z" fill="#161b22" stroke="#30363d"/><text x="351.2" y="136" class="hi" font-size="16">OpenCV</text></g><g class="fade" style="animation-delay:0.56s"><path d="M440.79999999999995 114H558.8V140L552.8 146H434.79999999999995V120Z" fill="#161b22" stroke="#30363d"/><text x="448.79999999999995" y="136" class="hi" font-size="16">LLM agents</text></g><g class="fade" style="animation-delay:0.68s"><path d="M576.8 114H637.1999999999999V140L631.1999999999999 146H570.8V120Z" fill="#161b22" stroke="#30363d"/><text x="584.8" y="136" class="hi" font-size="16">eBPF</text></g><text x="34" y="188" class="lbl">WEB</text><g class="fade" style="animation-delay:0.39s"><path d="M236 166H306.0V192L300.0 198H230V172Z" fill="#161b22" stroke="#30363d"/><text x="244" y="188" class="hi" font-size="16">React</text></g><g class="fade" style="animation-delay:0.47s"><path d="M324.0 166H413.2V192L407.2 198H318.0V172Z" fill="#161b22" stroke="#30363d"/><text x="332.0" y="188" class="hi" font-size="16">Node.js</text></g><g class="fade" style="animation-delay:0.55s"><path d="M431.2 166H491.6V192L485.6 198H425.2V172Z" fill="#161b22" stroke="#30363d"/><text x="439.2" y="188" class="hi" font-size="16">Vite</text></g><text x="34" y="240" class="lbl">TOOLS</text><g class="fade" style="animation-delay:0.39s"><path d="M236 218H306.0V244L300.0 250H230V224Z" fill="#161b22" stroke="#30363d"/><text x="244" y="240" class="hi" font-size="16">Linux</text></g><g class="fade" style="animation-delay:0.47s"><path d="M324.0 218H374.8V244L368.8 250H318.0V224Z" fill="#161b22" stroke="#30363d"/><text x="332.0" y="240" class="hi" font-size="16">Git</text></g><g class="fade" style="animation-delay:0.52s"><path d="M392.8 218H549.2V244L543.2 250H386.8V224Z" fill="#161b22" stroke="#30363d"/><text x="400.8" y="240" class="hi" font-size="16">GitHub Actions</text></g><g class="fade" style="animation-delay:0.67s"><path d="M567.2 218H637.2V244L631.2 250H561.2V224Z" fill="#161b22" stroke="#30363d"/><text x="575.2" y="240" class="hi" font-size="16">MySQL</text></g><g class="fade" style="animation-delay:0.74s"><path d="M655.2 218H744.4000000000001V244L738.4000000000001 250H649.2V224Z" fill="#161b22" stroke="#30363d"/><text x="663.2" y="240" class="hi" font-size="16">VS Code</text></g>
+</svg>

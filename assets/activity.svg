@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#161b22"/></pattern>
+<linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset="1" stop-color="#e6edf3" stop-opacity=".06"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#6e7681"/><stop offset="1" stop-color="#e6edf3"/></linearGradient>
+<clipPath id="cp"><path d="M16 0H1184L1200 16V284L1184 300H16L0 284V16Z"/></clipPath>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.lbl { fill:#6e7681; font-size:13px; letter-spacing:2px; }
+.txt { fill:#8b949e; font-size:16px; }
+.hi { fill:#e6edf3; }
+.blink { animation: blink 1.1s steps(1) infinite; }
+.fade { opacity:0; animation: fade .6s ease-out forwards; }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow 1.4s cubic-bezier(.2,.8,.2,1) forwards; transform: scaleX(0); }
+.scan { animation: scan 6s linear infinite; }
+@keyframes blink { 50% { opacity:0 } }
+@keyframes fade { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+@keyframes grow { to { transform: scaleX(1) } }
+@keyframes scan { from { transform:translateY(-140px) } to { transform:translateY(900px) } }
+.draw { stroke-dasharray: 2000; stroke-dashoffset: 2000; animation: draw 2.4s ease-out forwards; } @keyframes draw { to { stroke-dashoffset: 0 } }</style>
+<g clip-path="url(#cp)"><rect width="1200" height="300" fill="#0a0e13"/><rect width="1200" height="300" fill="url(#g)"/><rect class="scan" width="1200" height="140" fill="url(#sg)"/></g>
+<path d="M16 0H1184L1200 16V284L1184 300H16L0 284V16Z" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<g stroke="#e6edf3" stroke-width="2" fill="none" filter="url(#glow)"><path d="M6 30V6H30"/><path d="M1170 6H1194V30"/><path d="M6 270V294H30"/><path d="M1194 270V294H1170"/></g>
+<text x="34" y="32" class="lbl" style="font-size:12px">SIGNAL <tspan class="hi">//</tspan> ACTIVITY</text>
+<circle cx="1071" cy="28" r="4" fill="#e6edf3" class="blink" filter="url(#glow)"/><text x="1166" y="32" text-anchor="end" class="lbl" style="font-size:12px">STREAMING</text>
+<line x1="34" y1="46" x2="1166" y2="46" stroke="#161b22"/>
+<text x="40" y="84" class="lbl">CONTRIBUTIONS // LAST 60 DAYS</text>
+<line x1="40" y1="250" x2="640" y2="250" stroke="#161b22"/><line x1="40" y1="210" x2="640" y2="210" stroke="#161b22"/><line x1="40" y1="170" x2="640" y2="170" stroke="#161b22"/><line x1="40" y1="130" x2="640" y2="130" stroke="#161b22"/><line x1="40" y1="90" x2="640" y2="90" stroke="#161b22"/>
+<polygon points="40,250 40.0,250.0 50.2,250.0 60.3,250.0 70.5,250.0 80.7,250.0 90.8,250.0 101.0,250.0 111.2,250.0 121.4,250.0 131.5,250.0 141.7,250.0 151.9,250.0 162.0,250.0 172.2,250.0 182.4,250.0 192.5,250.0 202.7,250.0 212.9,250.0 223.1,250.0 233.2,250.0 243.4,250.0 253.6,245.8 263.7,245.8 273.9,250.0 284.1,250.0 294.2,250.0 304.4,245.8 314.6,250.0 324.7,250.0 334.9,90.0 345.1,132.1 355.3,250.0 365.4,245.8 375.6,207.9 385.8,250.0 395.9,250.0 406.1,250.0 416.3,250.0 426.4,245.8 436.6,250.0 446.8,250.0 456.9,182.6 467.1,199.5 477.3,250.0 487.5,250.0 497.6,250.0 507.8,250.0 518.0,250.0 528.1,250.0 538.3,250.0 548.5,250.0 558.6,250.0 568.8,250.0 579.0,250.0 589.2,250.0 599.3,250.0 609.5,250.0 619.7,250.0 629.8,250.0 640.0,250.0 640,250" fill="#e6edf3" fill-opacity=".07"/>
+<polyline class="draw" points="40.0,250.0 50.2,250.0 60.3,250.0 70.5,250.0 80.7,250.0 90.8,250.0 101.0,250.0 111.2,250.0 121.4,250.0 131.5,250.0 141.7,250.0 151.9,250.0 162.0,250.0 172.2,250.0 182.4,250.0 192.5,250.0 202.7,250.0 212.9,250.0 223.1,250.0 233.2,250.0 243.4,250.0 253.6,245.8 263.7,245.8 273.9,250.0 284.1,250.0 294.2,250.0 304.4,245.8 314.6,250.0 324.7,250.0 334.9,90.0 345.1,132.1 355.3,250.0 365.4,245.8 375.6,207.9 385.8,250.0 395.9,250.0 406.1,250.0 416.3,250.0 426.4,245.8 436.6,250.0 446.8,250.0 456.9,182.6 467.1,199.5 477.3,250.0 487.5,250.0 497.6,250.0 507.8,250.0 518.0,250.0 528.1,250.0 538.3,250.0 548.5,250.0 558.6,250.0 568.8,250.0 579.0,250.0 589.2,250.0 599.3,250.0 609.5,250.0 619.7,250.0 629.8,250.0 640.0,250.0" fill="none" stroke="#e6edf3" stroke-width="2" filter="url(#glow)"/>
+<circle cx="640.0" cy="250.0" r="4" fill="#e6edf3" class="blink"/>
+<text x="40" y="272" class="lbl" style="font-size:11px">10-22</text><text x="640" y="272" text-anchor="end" class="lbl" style="font-size:11px">TODAY</text>
+<text x="640" y="84" text-anchor="end" class="lbl" style="font-size:11px">PEAK 38</text>
+<line x1="680" y1="70" x2="680" y2="280" stroke="#161b22"/><text x="710" y="84" class="lbl">EVENT FEED</text><g class="fade" style="animation-delay:0.30s"><text x="710" y="118" class="lbl" style="font-size:11px">15H AGO</text>
+<text x="800" y="118" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">vshriwas051-code</tspan></text></g><g class="fade" style="animation-delay:0.45s"><text x="710" y="146" class="lbl" style="font-size:11px">7D AGO</text>
+<text x="800" y="146" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">smriti-saathi</tspan></text></g><g class="fade" style="animation-delay:0.60s"><text x="710" y="174" class="lbl" style="font-size:11px">7D AGO</text>
+<text x="800" y="174" class="txt" font-size="14">created branch <tspan class="hi">smriti-saathi</tspan></text></g><g class="fade" style="animation-delay:0.75s"><text x="710" y="202" class="lbl" style="font-size:11px">7D AGO</text>
+<text x="800" y="202" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">smriti-saathi</tspan></text></g><g class="fade" style="animation-delay:0.90s"><text x="710" y="230" class="lbl" style="font-size:11px">7D AGO</text>
+<text x="800" y="230" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">smriti-saathi</tspan></text></g><g class="fade" style="animation-delay:1.05s"><text x="710" y="258" class="lbl" style="font-size:11px">7D AGO</text>
+<text x="800" y="258" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">smriti-saathi</tspan></text></g>
+</svg>

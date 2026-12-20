@@ -1,131 +1,167 @@
-<!-- ============ HERO ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:1e3a8a&height=220&section=header&text=Vikas%20Shriwas&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=CSE%20%40%20Sapthagiri%20NPS%20University%20%C2%B7%20Bengaluru&descAlignY=65&descSize=18" width="100%"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=64FFDA&center=true&vCenter=true&width=650&lines=AI+Security+%26+ML+Builder;Hackathon+Regular+%C2%B7+Second+Runner-Up+%40+CHAOS;Building+tools+that+keep+AI+agents+safe"/>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/vikas-shriwas-870285378"><img src="https://img.shields.io/badge/LinkedIn-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=64ffda"/></a>
-  <a href="mailto:vshriwas051@gmail.com"><img src="https://img.shields.io/badge/Email-1e3a8a?style=for-the-badge&logo=gmail&logoColor=64ffda"/></a>
-  <a href="https://github.com/vshriwas051-code"><img src="https://img.shields.io/badge/GitHub-1e3a8a?style=for-the-badge&logo=github&logoColor=64ffda"/></a>
-  <img src="https://komarev.com/ghpvc/?username=vshriwas051-code&label=Views&color=1e3a8a&style=for-the-badge"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
-
-<!-- ============ 01 ABOUT ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=01+%C2%B7+About+me"/>
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-**Who I am**
+# Vikas Shriwas
 
-- 🎓 3rd-semester BE CSE, Sapthagiri NPS University
-- 📍 Bengaluru, India
-- 🛡️ Into AI security, computer vision and agent systems
-- 💼 Open to tech internships
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8B949E&vCenter=true&width=420&lines=Building+tools+that+keep+AI+agents+safe;AI+security+%26+ML+builder;1st+place+%C2%B7+NHCE+Ideathon+2026"/>
+
+CSE student at Sapthagiri NPS University, Bengaluru. I build security tools for AI agents and turn ideas into working demos in 24 hours.
+
+**Now** · Building Vetter, an open-source MCP server security checker<br>
+**Research** · CPU / GPU / Neural Engine scheduling on Apple Silicon<br>
+**Open to** · Tech internships
+
+[LinkedIn](https://www.linkedin.com/in/vikas-shriwas-870285378) · [Email](mailto:vshriwas051@gmail.com) · [LeetCode](https://leetcode.com/u/vikas_shriwas__07)
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top" align="center">
 
-**Right now**
-
-- 🔭 Building **Vetter**, an open-source MCP server security checker
-- 🧪 Researching CPU / GPU / Neural Engine scheduling on Apple Silicon
-- 🏆 Hackathons with team Stark Industry Interns
-- ⚡ Idea to working demo in 24 hours
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=vshriwas051-code&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&border_color=30363d&border_radius=8"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=vshriwas051-code&background=0d1117&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&border_radius=8"/>
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
+---
 
-<!-- ============ 02 TECH STACK ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=02+%C2%B7+Tech+stack"/>
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[MemGuard](https://github.com/vshriwas051-code/memguard)**<br>
+<img src="https://img.shields.io/github/last-commit/vshriwas051-code/memguard?style=flat-square&label=updated&color=30363d&labelColor=161b22"/>
+<img src="https://img.shields.io/github/languages/top/vshriwas051-code/memguard?style=flat-square&color=30363d&labelColor=161b22"/>
+
+Zero-trust memory security for AI agents.
+
+<details>
+<summary>Case study</summary>
+<br>
+
+**Problem** · An AI agent's memory can be poisoned, so one bad input changes its future behaviour.<br>
+**Built** · A zero-trust memory layer that checks what an agent stores and recalls.<br>
+**Result** · Presented at LaserHacks 2026, Lasell University, USA.
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+**[niche-vc-project](https://github.com/vshriwas051-code/niche-vc-project)**<br>
+<img src="https://img.shields.io/github/last-commit/vshriwas051-code/niche-vc-project?style=flat-square&label=updated&color=30363d&labelColor=161b22"/>
+<img src="https://img.shields.io/github/languages/top/vshriwas051-code/niche-vc-project?style=flat-square&color=30363d&labelColor=161b22"/>
+
+eBPF runtime governance for autonomous LLM agents.
+
+<details>
+<summary>Case study</summary>
+<br>
+
+**Problem** · Autonomous agents run system actions that nothing checks at runtime.<br>
+**Built** · eBPF-based policy enforcement that watches and limits what an agent can do.<br>
+**Result** · Working prototype, open source on GitHub.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[drug-field-test](https://github.com/vshriwas051-code/drug-field-test)**<br>
+<img src="https://img.shields.io/github/last-commit/vshriwas051-code/drug-field-test?style=flat-square&label=updated&color=30363d&labelColor=161b22"/>
+<img src="https://img.shields.io/github/languages/top/vshriwas051-code/drug-field-test?style=flat-square&color=30363d&labelColor=161b22"/>
+
+Capturing and authenticating chemical field-test cards.
+
+<details>
+<summary>Case study</summary>
+<br>
+
+**Problem** · Field drug-test results are read by eye and are easy to dispute.<br>
+**Built** · A web platform and image pipeline that reads test cards and keeps a tamper-evident record.<br>
+**Result** · Working web platform and image pipeline, open source on GitHub.
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+**[plant-disease](https://github.com/vshriwas051-code/plant-disease)**<br>
+<img src="https://img.shields.io/github/last-commit/vshriwas051-code/plant-disease?style=flat-square&label=updated&color=30363d&labelColor=161b22"/>
+<img src="https://img.shields.io/github/languages/top/vshriwas051-code/plant-disease?style=flat-square&color=30363d&labelColor=161b22"/>
+
+Deep learning model for plant leaf disease detection.
+
+<details>
+<summary>Case study</summary>
+<br>
+
+**Problem** · Leaf diseases are often spotted too late to save the crop.<br>
+**Built** · A deep learning model that classifies leaf diseases from a photo.<br>
+**Result** · Trained model with an image-upload demo, open source on GitHub.
+
+</details>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Recently shipped
+
+<!--START_SECTION:shipped-->
+<!--END_SECTION:shipped-->
+
+---
+
+## Hackathons
+
+<!--START_SECTION:hackathons-->
+<!--END_SECTION:hackathons-->
+
+---
+
+## Tech stack
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,vite,java,pytorch,opencv,mysql,linux,git,github,vscode&theme=dark&perline=14"/>
+
+---
+
+## Stats
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,vite,java,pytorch,opencv,mysql,linux,git,github,vscode&theme=dark&perline=7"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
-
-<!-- ============ 03 ANALYTICS ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=03+%C2%B7+GitHub+analytics"/>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vshriwas051-code&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=vshriwas051-code&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda&sideLabels=ccd6f6&currStreakNum=ccd6f6&sideNums=ccd6f6&dates=8892b0&stroke=1e3a8a&hide_border=true&border_radius=10"/>
+  <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
 </p>
 <p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
+  <img height="170" src="./profile-summary-card-output/github_dark/4-productive-time.svg"/>
+  <img height="170" src="https://leetcard.jacoblin.cool/vikas_shriwas__07?theme=dark&font=Inter&border=0&radius=8"/>
 </p>
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vshriwas051-code&layout=compact&langs_count=8&card_width=340&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&hide_border=true&border_radius=10"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vshriwas051-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=vshriwas051-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
+---
 
-<!-- ============ 04 HACKATHONS ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=04+%C2%B7+Hackathons+and+wins"/>
-
-| Event | Project | Result |
-| --- | --- | --- |
-| CHAOS · IEEE RUAS, Pravrutti 2.0 (Oct 2026) | **GeneGuard**: predicts antibiotic resistance from bacterial genomes | 🥉 Second Runner-Up |
-| The Big Hack 2.0 · Tech Habba 2026 (Nov 2026) | **The Language Barrier**: Kannada jailbreaks in open models | 🏅 Top 4 |
-| LaserHacks 2026 · Lasell University, USA (Oct 2026) | **MemGuard**: zero-trust memory security for AI agents | Presented |
-| STEM for Impact 2026 · Presidency University (Nov 2026) | **Pahunch**: offline circuit lab for rural students | Built in 24 h |
-| Graph Hacks · WeMakeDevs x FalkorDB (Oct 2026) | **Blast Radius**: on-call incident agent with a knowledge graph | Submitted |
-| wHACKiest 2026 · CodeRIT, MSRIT (Dec 2026) | **Vetter**: open-source MCP server security checker | In progress |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
-
-<!-- ============ 05 PROJECTS ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=05+%C2%B7+Featured+projects"/>
-
-<p align="center">
-  <a href="https://github.com/vshriwas051-code/niche-vc-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=niche-vc-project&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
-  <a href="https://github.com/vshriwas051-code/memguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=memguard&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/vshriwas051-code/drug-field-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=drug-field-test&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
-  <a href="https://github.com/vshriwas051-code/plant-disease"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vshriwas051-code&repo=plant-disease&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=64ffda&hide_border=true&border_radius=10"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
-
-<!-- ============ 06 ACTIVITY ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=06+%C2%B7+Activity"/>
-
-**Latest on GitHub**
+## Activity
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vshriwas051-code&bg_color=0a192f&color=ccd6f6&line=64ffda&point=ffffff&area=true&area_color=64ffda&title_color=64ffda&hide_border=true&radius=10" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vshriwas051-code&bg_color=0d1117&color=8b949e&line=e6edf3&point=e6edf3&area=true&area_color=8b949e&title_color=e6edf3&hide_border=true&radius=8"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a192f,50:64ffda,100:0a192f&height=2" width="100%"/>
+---
 
-<!-- ============ 07 CONTRIBUTIONS ============ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2000&color=64FFDA&vCenter=true&repeat=false&width=500&height=45&lines=07+%C2%B7+Contributions"/>
+## Contributions
 
-<img src="./profile-3d-contrib/profile-customize.svg" width="100%"/>
+<img width="100%" src="./profile-3d-contrib/profile-customize.svg"/>
 
-<img src="https://raw.githubusercontent.com/vshriwas051-code/vshriwas051-code/output/snake.svg" width="100%"/>
+<img width="100%" src="https://raw.githubusercontent.com/vshriwas051-code/vshriwas051-code/output/snake.svg"/>
 
-<!-- ============ FOOTER ============ -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/vikas-shriwas-870285378"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>&nbsp;&nbsp;
-  <a href="mailto:vshriwas051@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/vshriwas051-code"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0a192f&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=20&fontColor=64ffda&fontAlignY=70&animation=twinkling" width="100%"/>
+<p align="center"><sub>Built with GitHub Actions · updates itself every 6 hours</sub></p>

@@ -1,0 +1,26 @@
+name: Build HUD profile
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["profile.yml", "projects.yml", "hackathons.yml", ".github/scripts/build.py"]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml
+      - run: python .github/scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_NAME: ${{ github.repository_owner }}
+      - name: Commit and push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add README.md assets
+          git diff --cached --quiet || (git commit -m "Rebuild HUD profile" && git push)

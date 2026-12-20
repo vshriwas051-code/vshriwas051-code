@@ -1,0 +1,20 @@
+# Edit this file to change your header, links and tech stack.
+name: "Vikas Shriwas"
+subtitle: "AI SECURITY ENGINEER // ML BUILDER"
+role: "AI security & ML builder"
+now: "Building Vetter, an open-source MCP security checker"
+now_short: "Building Vetter // MCP security checker"
+status: "Open to tech internships"
+leetcode: "vikas_shriwas__07"
+
+links:
+  linkedin: "https://www.linkedin.com/in/vikas-shriwas-870285378"
+  email: "mailto:vshriwas051@gmail.com"
+  leetcode: "https://leetcode.com/u/vikas_shriwas__07"
+  github: "https://github.com/vshriwas051-code"
+
+stack:
+  Languages: ["Python", "TypeScript", "JavaScript", "Java", "SQL"]
+  "ML / AI": ["PyTorch", "OpenCV", "LLM agents", "eBPF"]
+  Web: ["React", "Node.js", "Vite"]
+  Tools: ["Linux", "Git", "GitHub Actions", "MySQL", "VS Code"]

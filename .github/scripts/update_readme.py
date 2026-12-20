@@ -48,3 +48,9 @@ readme = open("README.md").read()
 readme = put(readme, "hackathons", hack)
 readme = put(readme, "shipped", ship)
 open("README.md", "w").write(readme)
+
+# Keep the HUD header counts in sync
+hud = "assets/hud-header.svg"
+h = open(hud).read()
+h = re.sub(r"\d+ HACKATHONS  ·  \d+ PODIUMS", f"{total} HACKATHONS  ·  {podiums} PODIUMS", h)
+open(hud, "w").write(h)

@@ -1,12 +1,8 @@
+<img width="100%" src="./assets/hud-header.svg" alt="Vikas Shriwas, AI security and ML builder"/>
+
 <table>
 <tr>
 <td width="55%" valign="top">
-
-# Vikas Shriwas
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=8B949E&vCenter=true&width=420&lines=Building+tools+that+keep+AI+agents+safe;AI+security+%26+ML+builder;1st+place+%C2%B7+NHCE+Ideathon+2026"/>
-
-CSE student at Sapthagiri NPS University, Bengaluru. I build security tools for AI agents and turn ideas into working demos in 24 hours.
 
 **Now** · Building Vetter, an open-source MCP server security checker<br>
 **Research** · CPU / GPU / Neural Engine scheduling on Apple Silicon<br>
@@ -17,16 +13,14 @@ CSE student at Sapthagiri NPS University, Bengaluru. I build security tools for 
 </td>
 <td width="45%" valign="top" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=vshriwas051-code&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&border_color=30363d&border_radius=8"/>
 <img width="100%" src="https://streak-stats.demolab.com?user=vshriwas051-code&background=0d1117&border=30363d&stroke=30363d&ring=8b949e&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=8b949e&sideLabels=8b949e&dates=6e7681&border_radius=8"/>
 
 </td>
 </tr>
 </table>
 
----
 
-## Projects
+<img width="100%" src="./assets/sec-01.svg" alt="Projects"/>
 
 <table>
 <tr>
@@ -111,9 +105,8 @@ Deep learning model for plant leaf disease detection.
 </tr>
 </table>
 
----
 
-## Recently shipped
+<img width="100%" src="./assets/sec-02.svg" alt="Recently shipped"/>
 
 <!--START_SECTION:shipped-->
 - [sinukatneoulsy](https://github.com/vshriwas051-code/sinukatneoulsy) · No description yet · <sub>03 Dec 2026</sub>
@@ -123,9 +116,8 @@ Deep learning model for plant leaf disease detection.
 - [pahunch](https://github.com/vshriwas051-code/pahunch) · No description yet · <sub>17 Nov 2026</sub>
 <!--END_SECTION:shipped-->
 
----
 
-## Hackathons
+<img width="100%" src="./assets/sec-03.svg" alt="Hackathons"/>
 
 <!--START_SECTION:hackathons-->
 <img src="https://img.shields.io/badge/hackathons-7-30363d?style=flat-square&labelColor=161b22"/> <img src="https://img.shields.io/badge/podiums-2-30363d?style=flat-square&labelColor=161b22"/>
@@ -141,15 +133,15 @@ Deep learning model for plant leaf disease detection.
 | CHAOS · IEEE RUAS, Pravrutti 2.0<br><sub>Oct 2026</sub> | **GeneGuard**: predicts antibiotic resistance from bacterial genomes | Second Runner-Up |
 <!--END_SECTION:hackathons-->
 
----
 
-## Tech stack
+<img width="100%" src="./assets/sec-04.svg" alt="Tech stack"/>
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,vite,java,pytorch,opencv,mysql,linux,git,github,vscode&theme=dark&perline=14"/>
 
----
 
-## Stats
+<img width="100%" src="./assets/sec-05.svg" alt="Stats"/>
+
+<p align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=vshriwas051-code&show_icons=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&border_color=30363d&border_radius=8"/></p>
 
 <p align="center">
   <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
@@ -163,21 +155,19 @@ Deep learning model for plant leaf disease detection.
   <img src="https://github-profile-trophy.vercel.app/?username=vshriwas051-code&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"/>
 </p>
 
----
 
-## Activity
+<img width="100%" src="./assets/sec-06.svg" alt="Activity"/>
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vshriwas051-code&bg_color=0d1117&color=8b949e&line=e6edf3&point=e6edf3&area=true&area_color=8b949e&title_color=e6edf3&hide_border=true&radius=8"/>
 
----
 
-## Contributions
+<img width="100%" src="./assets/sec-07.svg" alt="Contributions"/>
 
 <img width="100%" src="./profile-3d-contrib/profile-customize.svg"/>
 
 <img width="100%" src="https://raw.githubusercontent.com/vshriwas051-code/vshriwas051-code/output/snake.svg"/>
 
-<p align="center"><sub>Built with GitHub Actions · updates itself every 6 hours</sub></p>
+<img width="100%" src="./assets/footer.svg" alt="End of transmission"/>

@@ -31,11 +31,11 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 
 <clipPath id="type"><rect x="60" y="60" height="80" width="0"><animate attributeName="width" from="0" to="700" dur="1.4s" begin=".2s" fill="freeze"/></rect></clipPath>
 <g clip-path="url(#type)"><text x="66" y="118" class="hi" font-size="54" font-weight="700" letter-spacing="10" filter="url(#glow)">VIKAS SHRIWAS</text></g>
-<text x="70" y="156" fill="#8b949e" font-size="15" letter-spacing="4">AI SECURITY ENGINEER // ML BUILDER<tspan class="blink hi"> _</tspan></text>
+<text x="70" y="156" fill="#8b949e" font-size="15" letter-spacing="4">STUDENT DEVELOPER<tspan class="blink hi"> _</tspan></text>
 <line x1="70" y1="174" x2="660" y2="174" stroke="#30363d" stroke-dasharray="2 6"/>
 <g class="fade" style="animation-delay:1.60s"><text x="70" y="204" class="lbl" style="font-size:14px">ROLE</text>
-<text x="160" y="204" fill="#30363d" font-size="14">..............</text><text x="290" y="204" class="hi" font-size="16">AI security &amp; ML builder</text></g><g class="fade" style="animation-delay:1.85s"><text x="70" y="231" class="lbl" style="font-size:14px">NOW</text>
-<text x="160" y="231" fill="#30363d" font-size="14">..............</text><text x="290" y="231" class="hi" font-size="16">Building Vetter // MCP security checker</text></g><g class="fade" style="animation-delay:2.10s"><text x="70" y="258" class="lbl" style="font-size:14px">STATUS</text>
+<text x="160" y="204" fill="#30363d" font-size="14">..............</text><text x="290" y="204" class="hi" font-size="16">Student developer, Bengaluru</text></g><g class="fade" style="animation-delay:1.85s"><text x="70" y="231" class="lbl" style="font-size:14px">NOW</text>
+<text x="160" y="231" fill="#30363d" font-size="14">..............</text><text x="290" y="231" class="hi" font-size="16">Learning by building</text></g><g class="fade" style="animation-delay:2.10s"><text x="70" y="258" class="lbl" style="font-size:14px">STATUS</text>
 <text x="160" y="258" fill="#30363d" font-size="14">..............</text><text x="290" y="258" class="hi" font-size="16">Open to tech internships</text></g><g class="fade" style="animation-delay:2.35s"><text x="70" y="285" class="lbl" style="font-size:14px">LATEST</text>
 <text x="160" y="285" fill="#30363d" font-size="14">..............</text><text x="290" y="285" class="hi" font-size="16">1st Place // NHCE Ideathon 2026</text></g>
 <circle cx="1010" cy="175" r="110" fill="none" stroke="#30363d"/><circle cx="1010" cy="175" r="74" fill="none" stroke="#161b22"/><circle cx="1010" cy="175" r="38" fill="none" stroke="#161b22"/>

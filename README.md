@@ -116,6 +116,11 @@ Deep learning model for plant leaf disease detection.
 ## Recently shipped
 
 <!--START_SECTION:shipped-->
+- [sinukatneoulsy](https://github.com/vshriwas051-code/sinukatneoulsy) · No description yet · <sub>03 Dec 2026</sub>
+- [personal-expense-tracker](https://github.com/vshriwas051-code/personal-expense-tracker) · No description yet · <sub>02 Dec 2026</sub>
+- [snpsu-exam-fee-portal](https://github.com/vshriwas051-code/snpsu-exam-fee-portal) · No description yet · <sub>29 Nov 2026</sub>
+- [career-recommender](https://github.com/vshriwas051-code/career-recommender) · AI career recommendation system: student profile → top-3 job roles with reasons, skill gaps and next steps · <sub>23 Nov 2026</sub>
+- [pahunch](https://github.com/vshriwas051-code/pahunch) · No description yet · <sub>17 Nov 2026</sub>
 <!--END_SECTION:shipped-->
 
 ---
@@ -123,6 +128,17 @@ Deep learning model for plant leaf disease detection.
 ## Hackathons
 
 <!--START_SECTION:hackathons-->
+<img src="https://img.shields.io/badge/hackathons-7-30363d?style=flat-square&labelColor=161b22"/> <img src="https://img.shields.io/badge/podiums-2-30363d?style=flat-square&labelColor=161b22"/>
+
+| Event | Project | Result |
+| --- | --- | --- |
+| wHACKiest 2026 · CodeRIT, MSRIT<br><sub>Dec 2026</sub> | [**Vetter**](https://github.com/prithvipm412/vetter-mcp): open-source MCP server security checker | In progress |
+| The Big Hack 2.0 · Tech Habba 2026<br><sub>Nov 2026</sub> | **The Language Barrier**: measuring and reducing Kannada jailbreaks in open models | Top 4 |
+| STEM for Impact 2026 · Presidency University<br><sub>Nov 2026</sub> | **Pahunch**: offline circuit lab for rural students | Built in 24 h |
+| NHCE Ideathon 2026 · New Horizon College of Engineering (national level)<br><sub>Nov 2026</sub> | **LoopLoad**: AI planner that chains loaded trips so trucks don't run empty; cut empty km by ~65% in simulation | 1st Place |
+| LaserHacks 2026 · Lasell University, USA<br><sub>Oct 2026</sub> | [**MemGuard**](https://github.com/vshriwas051-code/memguard): zero-trust memory security for AI agents | Presented |
+| Graph Hacks · WeMakeDevs x FalkorDB<br><sub>Oct 2026</sub> | **Blast Radius**: on-call incident agent with a knowledge graph | Submitted |
+| CHAOS · IEEE RUAS, Pravrutti 2.0<br><sub>Oct 2026</sub> | **GeneGuard**: predicts antibiotic resistance from bacterial genomes | Second Runner-Up |
 <!--END_SECTION:hackathons-->
 
 ---

@@ -33,7 +33,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <circle cx="640.0" cy="250.0" r="4" fill="#e6edf3" class="blink"/>
 <text x="40" y="272" class="lbl" style="font-size:11px">10-23</text><text x="640" y="272" text-anchor="end" class="lbl" style="font-size:11px">TODAY</text>
 <text x="640" y="84" text-anchor="end" class="lbl" style="font-size:11px">PEAK 38</text>
-<line x1="680" y1="70" x2="680" y2="280" stroke="#161b22"/><text x="710" y="84" class="lbl">EVENT FEED</text><g class="fade" style="animation-delay:0.30s"><text x="710" y="118" class="lbl" style="font-size:11px">18H AGO</text>
+<line x1="680" y1="70" x2="680" y2="280" stroke="#161b22"/><text x="710" y="84" class="lbl">EVENT FEED</text><g class="fade" style="animation-delay:0.30s"><text x="710" y="118" class="lbl" style="font-size:11px">1D AGO</text>
 <text x="800" y="118" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">vshriwas051-code</tspan></text></g><g class="fade" style="animation-delay:0.45s"><text x="710" y="146" class="lbl" style="font-size:11px">1D AGO</text>
 <text x="800" y="146" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">vshriwas051-code</tspan></text></g><g class="fade" style="animation-delay:0.60s"><text x="710" y="174" class="lbl" style="font-size:11px">1D AGO</text>
 <text x="800" y="174" class="txt" font-size="14">pushed 1 commit(s) to <tspan class="hi">vshriwas051-code</tspan></text></g><g class="fade" style="animation-delay:0.75s"><text x="710" y="202" class="lbl" style="font-size:11px">1D AGO</text>

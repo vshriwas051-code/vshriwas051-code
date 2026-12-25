@@ -27,6 +27,6 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <circle cx="507" cy="28" r="4" fill="#e6edf3" class="blink" filter="url(#glow)"/><text x="556" y="32" text-anchor="end" class="lbl" style="font-size:12px">OPEN</text>
 <line x1="34" y1="46" x2="556" y2="46" stroke="#161b22"/>
 <text x="34" y="84" class="hi" font-size="26" font-weight="700" letter-spacing="2" filter="url(#glow)">niche-vc-project</text>
-<text x="556" y="84" text-anchor="end" class="lbl" style="font-size:11px">JAVASCRIPT · UPDATED 2026-04-08</text>
+<text x="556" y="84" text-anchor="end" class="lbl" style="font-size:11px">JAVASCRIPT · UPDATED 2026-12-25</text>
 <text x="34" y="122" class="txt">eBPF runtime governance for autonomous LLM agents.</text><line x1="34" y1="152" x2="556" y2="152" stroke="#30363d" stroke-dasharray="2 6"/><text x="34" y="176" class="lbl">PROBLEM</text><text x="146" y="176" class="txt" font-size="15">Autonomous agents run system actions that</text><text x="146" y="198" class="txt" font-size="15">nothing checks at runtime.</text><text x="34" y="230" class="lbl">BUILT</text><text x="146" y="230" class="txt" font-size="15">eBPF-based policy enforcement that watches</text><text x="146" y="252" class="txt" font-size="15">and limits what an agent can do.</text><text x="34" y="284" class="lbl">RESULT</text><text x="146" y="284" class="txt" font-size="15">Working prototype, open source on GitHub.</text>
 </svg>

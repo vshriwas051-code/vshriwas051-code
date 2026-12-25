@@ -26,25 +26,25 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <text x="34" y="32" class="lbl" style="font-size:12px">LOG <tspan class="hi">//</tspan> RECENTLY SHIPPED</text>
 <circle cx="1099" cy="28" r="4" fill="#e6edf3" class="blink" filter="url(#glow)"/><text x="1166" y="32" text-anchor="end" class="lbl" style="font-size:12px">SYNCED</text>
 <line x1="34" y1="46" x2="1166" y2="46" stroke="#161b22"/>
-<g class="fade" style="animation-delay:0.30s"><text x="34" y="92" class="hi" font-size="17">&gt; sinukatneoulsy</text>
-<text x="330" y="92" class="txt" font-size="15">Terminal-based hospital management system for patie…</text>
-<text x="980" y="92" class="lbl">PYTHON</text>
-<text x="1166" y="92" text-anchor="end" class="lbl">03 DEC</text>
-<line x1="34" y1="106" x2="1166" y2="106" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.45s"><text x="34" y="134" class="hi" font-size="17">&gt; personal-expense-tracker</text>
-<text x="330" y="134" class="txt" font-size="15">DBMS project: personal expense tracker</text>
+<g class="fade" style="animation-delay:0.30s"><text x="34" y="92" class="hi" font-size="17">&gt; niche-vc-project</text>
+<text x="330" y="92" class="txt" font-size="15">eBPF-based runtime governance and policy enforcemen…</text>
+<text x="980" y="92" class="lbl">JAVASCRIPT</text>
+<text x="1166" y="92" text-anchor="end" class="lbl">25 DEC</text>
+<line x1="34" y1="106" x2="1166" y2="106" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.45s"><text x="34" y="134" class="hi" font-size="17">&gt; plant-disease</text>
+<text x="330" y="134" class="txt" font-size="15">Deep learning model that detects plant leaf disease…</text>
 <text x="980" y="134" class="lbl">PYTHON</text>
-<text x="1166" y="134" text-anchor="end" class="lbl">02 DEC</text>
-<line x1="34" y1="148" x2="1166" y2="148" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.60s"><text x="34" y="176" class="hi" font-size="17">&gt; snpsu-exam-fee-portal</text>
-<text x="330" y="176" class="txt" font-size="15">WRITE ONE LINE ABOUT THIS PROJECT</text>
-<text x="980" y="176" class="lbl">JAVASCRIPT</text>
-<text x="1166" y="176" text-anchor="end" class="lbl">29 NOV</text>
-<line x1="34" y1="190" x2="1166" y2="190" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.75s"><text x="34" y="218" class="hi" font-size="17">&gt; career-recommender</text>
-<text x="330" y="218" class="txt" font-size="15">AI career recommendation system: student profile →…</text>
+<text x="1166" y="134" text-anchor="end" class="lbl">25 DEC</text>
+<line x1="34" y1="148" x2="1166" y2="148" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.60s"><text x="34" y="176" class="hi" font-size="17">&gt; sinukatneoulsy</text>
+<text x="330" y="176" class="txt" font-size="15">Terminal-based hospital management system for patie…</text>
+<text x="980" y="176" class="lbl">PYTHON</text>
+<text x="1166" y="176" text-anchor="end" class="lbl">03 DEC</text>
+<line x1="34" y1="190" x2="1166" y2="190" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.75s"><text x="34" y="218" class="hi" font-size="17">&gt; personal-expense-tracker</text>
+<text x="330" y="218" class="txt" font-size="15">DBMS project: personal expense tracker</text>
 <text x="980" y="218" class="lbl">PYTHON</text>
-<text x="1166" y="218" text-anchor="end" class="lbl">23 NOV</text>
-<line x1="34" y1="232" x2="1166" y2="232" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.90s"><text x="34" y="260" class="hi" font-size="17">&gt; pahunch</text>
-<text x="330" y="260" class="txt" font-size="15">Offline circuit lab for rural students (STEM for Im…</text>
-<text x="980" y="260" class="lbl">-</text>
-<text x="1166" y="260" text-anchor="end" class="lbl">17 NOV</text>
+<text x="1166" y="218" text-anchor="end" class="lbl">02 DEC</text>
+<line x1="34" y1="232" x2="1166" y2="232" stroke="#161b22"/></g><g class="fade" style="animation-delay:0.90s"><text x="34" y="260" class="hi" font-size="17">&gt; snpsu-exam-fee-portal</text>
+<text x="330" y="260" class="txt" font-size="15">WRITE ONE LINE ABOUT THIS PROJECT</text>
+<text x="980" y="260" class="lbl">JAVASCRIPT</text>
+<text x="1166" y="260" text-anchor="end" class="lbl">29 NOV</text>
 <line x1="34" y1="274" x2="1166" y2="274" stroke="#161b22"/></g>
 </svg>

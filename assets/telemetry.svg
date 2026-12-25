@@ -37,7 +37,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <line x1="40" y1="260" x2="190" y2="260" stroke="#30363d"/></g><g class="fade" style="animation-delay:0.68s"><text x="230" y="200" class="lbl" style="font-size:11px">STARS EARNED</text>
 <text x="230" y="244" class="hi" font-size="40" font-weight="700" filter="url(#glow)">0</text>
 <line x1="230" y1="260" x2="380" y2="260" stroke="#30363d"/></g><g class="fade" style="animation-delay:0.80s"><text x="420" y="200" class="lbl" style="font-size:11px">FOLLOWERS</text>
-<text x="420" y="244" class="hi" font-size="40" font-weight="700" filter="url(#glow)">1</text>
+<text x="420" y="244" class="hi" font-size="40" font-weight="700" filter="url(#glow)">0</text>
 <line x1="420" y1="260" x2="570" y2="260" stroke="#30363d"/></g><line x1="630" y1="70" x2="630" y2="280" stroke="#161b22"/><text x="664" y="84" class="lbl">LANGUAGE MIX</text><text x="664" y="118" class="txt" font-size="14">Python</text><rect x="790" y="107" width="300" height="8" fill="#161b22"/>
 <rect class="grow" style="animation-delay:0.30s" x="790" y="107" width="117.1" height="8" fill="url(#bar)"/>
 <text x="1166" y="118" text-anchor="end" class="hi" font-size="14">39.0%</text><text x="664" y="150" class="txt" font-size="14">TypeScript</text><rect x="790" y="139" width="300" height="8" fill="#161b22"/>

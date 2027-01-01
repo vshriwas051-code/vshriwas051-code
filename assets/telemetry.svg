@@ -29,7 +29,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <g class="fade" style="animation-delay:0.20s"><text x="40" y="96" class="lbl" style="font-size:11px">CONTRIBUTIONS / YR</text>
 <text x="40" y="140" class="hi" font-size="40" font-weight="700" filter="url(#glow)">142</text>
 <line x1="40" y1="156" x2="190" y2="156" stroke="#30363d"/></g><g class="fade" style="animation-delay:0.32s"><text x="230" y="96" class="lbl" style="font-size:11px">CURRENT STREAK</text>
-<text x="230" y="140" class="hi" font-size="40" font-weight="700" filter="url(#glow)">1d</text>
+<text x="230" y="140" class="hi" font-size="40" font-weight="700" filter="url(#glow)">0d</text>
 <line x1="230" y1="156" x2="380" y2="156" stroke="#30363d"/></g><g class="fade" style="animation-delay:0.44s"><text x="420" y="96" class="lbl" style="font-size:11px">LONGEST STREAK</text>
 <text x="420" y="140" class="hi" font-size="40" font-weight="700" filter="url(#glow)">2d</text>
 <line x1="420" y1="156" x2="570" y2="156" stroke="#30363d"/></g><g class="fade" style="animation-delay:0.56s"><text x="40" y="200" class="lbl" style="font-size:11px">PUBLIC REPOS</text>
